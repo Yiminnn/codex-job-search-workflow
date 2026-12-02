@@ -13,3 +13,11 @@ A reusable Codex skill for finding research and engineering roles, verifying off
 4. For live discovery, connect only the sources needed for this run. For a scheduled run, adapt [`prompts/daily-job-search.md`](prompts/daily-job-search.md) in your scheduler. Begin read-only and verify one run before relying on the schedule.
 
 The workflow is instruction-based, not a hosted service or a GitHub Actions bot. It does not bundle connector credentials, a CV, a contact list, applicant data, or any automatic submission or outreach.
+
+## CV editing skill
+
+Use [`$cv-and-website-sync`](.agents/skills/cv-and-website-sync/SKILL.md) to tailor a CV to a role, manage shared LaTeX variants, and verify the rendered PDF. It does not publish or send the CV. Example prompt: `$cv-and-website-sync Tailor a private copy of my CV to this job description. Keep the base version unchanged and flag unverified claims.`
+
+## Contributors
+
+- [@Yiminnn](https://github.com/Yiminnn)
