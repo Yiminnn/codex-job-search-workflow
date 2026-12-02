@@ -1,0 +1,15 @@
+# Copy to settings.local.yml and change the example filters there.
+mode: read_only
+eligible_countries: [US]
+remote_requires_explicit_eligible_country: true
+role_types:
+  - phd_internship
+  - full_time
+focus_areas:
+  - agent_evaluation
+  - benchmark_infrastructure
+  - research_engineering
+  - post_training
+employers: []  # Empty means no employer allowlist.
+report_language: en
+report_only_changes: true

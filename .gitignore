@@ -1,0 +1,15 @@
+settings.local.yml
+*.local.*
+.env
+.env.*
+/state/
+/private/
+/records/
+/materials/
+/exports/
+/credentials/
+*.pdf
+*.docx
+*.xlsx
+*.csv
+*.zip
